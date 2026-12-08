@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 172
-- api: maintenance and dependency updates (2026-12-08 13:07)
+## Sprint 173
+- api: maintenance and dependency updates (2026-12-08 17:06)
